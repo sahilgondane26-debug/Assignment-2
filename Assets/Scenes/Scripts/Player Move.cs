@@ -9,7 +9,7 @@ public class PlayerMove : MonoBehaviour
     public Rigidbody rb; //set this in the inspector 
     
     //Tuneable variables
-    public float moveForce = 5f;
+    public float moveForce = 15f;
     public float jumpForce = 5f;
     public float maxSpeed = 5f;
 
